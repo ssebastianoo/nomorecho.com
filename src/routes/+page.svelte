@@ -12,53 +12,18 @@
 
 	const folders = [
 		{
-			id: "spotify",
-			text: "spotify",
-			url: "https://open.spotify.com/album/4IynMpI5KfGbSPBa7vv1wu",
-			offsetX: -20,
-			offsetY: -120
-		},
-		{
-			id: "apple-music",
-			text: "apple music",
-			url: "https://music.apple.com/it/album/pink-arc-ce79b1-ep/1893284584",
-			offsetX: 100,
+			id: "music",
+			text: "music",
+			url: "/music",
+			offsetX: -30,
 			offsetY: -100
 		},
 		{
-			id: "amazon-music",
-			text: "amazon music",
-			url: "https://music.apple.com/it/album/pink-arc-ce79b1-ep/1893284584",
-			offsetX: -120,
-			offsetY: -40
-		},
-		{
-			id: "youtube",
-			text: "youtube",
-			url: "https://music.youtube.com/playlist?list=OLAK5uy_nTan8iGTWVi9maiwyLoq01Iezxrr_Qh_Q",
-			offsetX: -120,
-			offsetY: 90
-		},
-		{
-			id: "tidal",
-			text: "tidal",
-			url: "https://tidal.com/album/515376749",
-			offsetX: 120,
-			offsetY: 180
-		},
-		{
-			id: "deezer",
-			text: "deezer",
-			url: "https://www.deezer.com/en/album/960022261",
-			offsetX: 10,
-			offsetY: 120
-		},
-		{
-			id: "bandcamp",
-			text: "bandcamp",
-			url: "https://nomorecho.bandcamp.com/album/pink-arc-ce79b1",
-			offsetX: -65,
-			offsetY: 210
+			id: "social",
+			text: "social",
+			url: "/social",
+			offsetX: -80,
+			offsetY: 70
 		}
 	] as const;
 
