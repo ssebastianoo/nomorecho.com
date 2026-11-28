@@ -202,7 +202,7 @@
 				</div>
 				<div class="sm:text-right">
 					<h1 class="text-5xl tracking-wide text-pink-arc">scheda tecnica</h1>
-					<p class="text-2xl">band · 4 elementi · set elettrico</p>
+					<p class="text-2xl">band · 4 elementi</p>
 					<p class="text-xl opacity-60">novembre 2026</p>
 				</div>
 			</header>
