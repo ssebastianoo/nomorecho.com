@@ -96,6 +96,7 @@
 		{ quantity: "1×", item: "Microfono Yamaha DM-105" },
 		{ quantity: "1×", item: "Microfono Sennheiser e835" },
 		{ quantity: "—", item: "Piatti della batteria" },
+		{ quantity: "1×", item: "Rullante" },
 		{ quantity: "1×", item: "Doppio pedale" }
 	];
 
@@ -124,7 +125,7 @@
 		{
 			quantity: "1×",
 			item: "Batteria (shell kit + hardware)",
-			note: "cassa, rullante, 2 tom, timpano, aste per piatti, sgabello",
+			note: "cassa, 2 tom, timpano, aste per piatti, sgabello",
 			tag: "richiesto",
 			must: true
 		},
@@ -514,7 +515,9 @@
 					<ul class="list-disc pl-5 marker:text-pink-arc">
 						<li>Possiamo usare microfoni, aste, DI e canali già sul palco per le altre band</li>
 						<li>Senza amp, basso e chitarra entrano in DI direttamente dalla pedaliera</li>
-						<li>Possiamo suonare sulla batteria condivisa: portiamo piatti e doppio pedale</li>
+						<li>
+							Possiamo suonare sulla batteria condivisa: portiamo piatti, rullante e doppio pedale
+						</li>
 					</ul>
 				</div>
 			</div>
